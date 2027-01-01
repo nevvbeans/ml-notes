@@ -1,6 +1,6 @@
 # 机器学习笔记
 
-[课程地图](https://nevvbeans.github.io/ml/) · [第 01 课 · 在线实验](https://nevvbeans.github.io/ml/01/#orders) · [用 Colab 改 Python](https://colab.research.google.com/github/nevvbeans/ml-notes/blob/main/01-supervised-learning/lesson.ipynb)
+[课程地图](https://nevvbeans.github.io/ml/) · [亲手做识别器](https://nevvbeans.github.io/ml/01/reader.html) · [试试订单实验](https://nevvbeans.github.io/ml/01/#orders) · [用 Colab 改 Python](https://colab.research.google.com/github/nevvbeans/ml-notes/blob/main/01-supervised-learning/lesson.ipynb)
 
 **第一课学监督学习。** 旧订单有配送距离，也有实际用时。新订单刚刚下单，只知道距离。能从旧订单学到什么，帮忙估计下一单要多久？
 
@@ -8,7 +8,9 @@
 
 这是按学习时能得到的线索画的一张简图。先学监督学习，容易检查每一步。神经网络是一种模型，能用在多种学习方式里。
 
-## 01　监督学习 · 从带答案的例子做预测
+## 01　监督学习 · 手写数字识别器
+
+**这一课能带走一个小工具。** 在[手写板](https://nevvbeans.github.io/ml/01/reader.html)补一句比较条件，试跑 100 张图，亲手写一下 0 和 1。最后保存能离线打开的 `my-reader.html` 和能继续修改的 `my_reader.py`。也可以直接在[本机的 Python 练习](01-supervised-learning/make_reader.py)里改一行，生成网页。
 
 [概念笔记](01-supervised-learning/) · [两种预测的源码](01-supervised-learning/orders.py) · [手写数字的源码](01-supervised-learning/digits.py)
 
@@ -36,13 +38,19 @@ python -m unittest discover -s 01-supervised-learning -v
 
 在这次固定划分中，全猜 0 答对 49/100，看中央四格答对 95/100。脚本会画出五张错图。测试使用 Python 3.13 和 scikit-learn 1.8。
 
-## 接下来
+## 接下来要做的作品
 
-- **02–03　分类与评估**　把范围扩到 0–9，比较整张图，再统计容易认错的数字。
-- **04–06　模型训练**　回到配送时间，用直线预测没见过的距离，再看梯度下降和神经网络。
-- **07–08　强化学习**　给机器人动作和奖励，观察它怎样选择路线。
+| 课 | 概念 | 可以保存或演示的成果 |
+| --- | --- | --- |
+| 02 | 最近邻 | 支持 0–9 的识别器 |
+| 03 | 模型评估 | 一份用错图和混淆矩阵解释误判的报告 |
+| 04 | 线性回归 | 输入距离就能给出分钟数的外卖用时估算器 |
+| 05 | 梯度下降 | 两种学习率的误差曲线对比图 |
+| 06 | 神经网络 | 一个小型识别网络和一张对比最近邻的成绩表 |
+| 07 | 强化学习 | 送货机器人和两条路线的回放 |
+| 08 | 游戏智能体 | 一张自制寻路关卡和两种策略的通关记录 |
 
-只有第 01 课已提供实验。每课的 Markdown 记录概念、代码、结果和一个可修改的问题。完成情况由学习者自己记录。
+目前第 01 课已开放。后续课程列出计划作品。个人进度由学习者自己记录。
 
 ## 数据与阅读
 
