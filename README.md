@@ -8,14 +8,17 @@
 
 这是按学习时能得到的线索画的一张简图。先学监督学习，容易检查每一步。神经网络是一种模型，能用在多种学习方式里。
 
-## 01　监督学习 · 手写数字识别器
+## 01　监督学习 · 猜拳和手写数字识别
 
-**这一课能带走一个小工具。** 在[手写板](https://nevvbeans.github.io/ml/01/reader.html)补一句比较条件，试跑 100 张图，亲手写一下 0 和 1。最后保存能离线打开的 `my-reader.html` 和能继续修改的 `my_reader.py`。也可以直接在[本机的 Python 练习](01-supervised-learning/make_reader.py)里改一行，生成网页。
+**作品 01 · 会学习的猜拳对手**　[rps.py](01-supervised-learning/rps.py) 从你相邻的两次出拳中学习。可以[自动回放六局](01-supervised-learning/README.md)，看看电脑从哪一局开始能猜中，又在哪一局被骗。只需要 Python 标准库。
+
+**配套练习 · 手写数字识别器**　在[手写板](https://nevvbeans.github.io/ml/01/reader.html)补一句比较条件，试跑 100 张图，亲手写一下 0 和 1。最后保存能离线打开的 `my-reader.html` 和能继续修改的 `my_reader.py`。也可以直接在[本机的 Python 练习](01-supervised-learning/make_reader.py)里改一行，生成网页。
 
 [概念笔记](01-supervised-learning/) · [两种预测的源码](01-supervised-learning/orders.py) · [手写数字的源码](01-supervised-learning/digits.py)
 
 | 已经知道什么 | 要预测什么 | 任务 |
 | --- | --- | --- |
+| 上一局的出拳 | 下一手是石头、剪刀还是布 | 三分类 |
 | 新订单的配送距离 | 会准时还是超时 | 分类，选类别 |
 | 同一笔订单的配送距离 | 要送多少分钟 | 回归，估数量 |
 | 一张手写数字图 | 写的是 0 还是 1 | 图片分类，0 和 1 是类别名 |
