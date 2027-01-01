@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="374" viewBox="0 0 820 374" role="img" aria-labelledby="head desc">
+  <title id="head">机器学习中三种常见的学习方式</title>
+  <desc id="desc">有样本答案的监督学习常见任务是分类和回归。无监督学习可以从无标签数据中找分组。强化学习根据行动的奖励学习策略。</desc>
+  <rect width="820" height="374" rx="14" fill="#f7fafb"/>
+  <g font-family="Arial, PingFang SC, Microsoft YaHei, sans-serif" font-size="18" fill="#203748">
+    <g stroke-linejoin="round" stroke-linecap="round" fill="none" stroke-width="2">
+      <path stroke="#9cb3bc" d="M410 69v12H157v23M410 81h253v23M410 69v35"/>
+      <path stroke="#178072" d="M157 189v32q0 12 12 12h441q12 0 12 12v14M198 233v26"/>
+      <g stroke="#356681" transform="translate(48 39)">
+        <circle r="19"/><path fill="#f4cd8c" d="M-11 11l6-16 16-6-6 16z"/><circle r="2" fill="#356681"/>
+      </g>
+    </g>
+    <g text-anchor="middle">
+      <text x="410" y="33" font-size="23" font-weight="bold">机器学习</text>
+      <text x="410" y="58" fill="#516873" font-size="16">训练时，有什么线索？</text>
+      <rect x="38" y="105" width="238" height="84" rx="11" fill="#d9f2e9" stroke="#77baa9"/>
+      <text x="157" y="139" font-size="22" font-weight="bold" fill="#106457">监督学习</text>
+      <text x="157" y="168">每个例子都有答案</text>
+      <rect x="291" y="105" width="238" height="84" rx="11" fill="#e7eef3"/>
+      <text x="410" y="139" font-size="22" font-weight="bold">无监督学习</text>
+      <text x="410" y="168">没有标签，找结构</text>
+      <rect x="544" y="105" width="238" height="84" rx="11" fill="#e7eef3"/>
+      <text x="663" y="139" font-size="22" font-weight="bold">强化学习</text>
+      <text x="663" y="168">根据行动的奖励学策略</text>
+      <rect x="308" y="214" width="204" height="36" fill="#f7fafb"/>
+      <text x="410" y="239" fill="#106457">两种常见的预测任务</text>
+      <rect x="38" y="259" width="320" height="90" rx="10" fill="white" stroke="#a3cec1"/>
+      <rect x="462" y="259" width="320" height="90" rx="10" fill="white" stroke="#a3cec1"/>
+      <text x="198" y="295" font-size="21" font-weight="bold" fill="#106457">分类 · 属于哪一类？</text>
+      <text x="198" y="327">准时或超时，手写 0 或 1</text>
+      <text x="622" y="295" font-size="21" font-weight="bold" fill="#106457">回归 · 数量是多少？</text>
+      <text x="622" y="327">预计送达用时 16 分钟</text>
+    </g>
+  </g>
+</svg>

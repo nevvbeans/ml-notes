@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="354" viewBox="0 0 820 354" role="img" aria-labelledby="head desc">
+  <title id="head">用三笔已完成的三公里订单预测一笔新订单</title>
+  <desc id="desc">训练时从 12、14 和 22 分钟学到平均用时 16 分钟。预测时只知道新单的距离。实际 17 分钟在评估时才使用，相差 1 分钟。</desc>
+  <rect width="820" height="354" fill="#f7fafb" rx="14"/>
+  <g font-family="Arial, PingFang SC, Microsoft YaHei, sans-serif" font-size="18" fill="#203748">
+    <text x="32" y="40" font-size="22" font-weight="bold">新订单的真实用时，什么时候才能看？</text>
+    <g stroke="#d2dee5" fill="none">
+      <path d="M32 62h756M32 155h756M32 246h756"/>
+    </g>
+    <g fill="none" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" stroke="#618095">
+      <path id="arrow" d="M329 109h48m-8-7 8 7-8 7"/>
+      <path d="M552 109h48m-8-7 8 7-8 7M329 200h48m-8-7 8 7-8 7M552 200h48m-8-7 8 7-8 7M329 292h48m-8-7 8 7-8 7M552 292h48m-8-7 8 7-8 7"/>
+    </g>
+    <g font-size="20" font-weight="bold" fill="#216183">
+      <text x="32" y="116">01 训练</text>
+      <text x="32" y="207">02 预测</text>
+      <text x="32" y="299">03 评估</text>
+    </g>
+    <g text-anchor="middle">
+      <g fill="#526c79" font-size="16">
+        <text x="222" y="98">旧订单 · 都是 3 公里</text>
+        <text x="464" y="98">算法</text>
+        <text x="697" y="98">学到的对应关系</text>
+        <text x="222" y="189">新订单 · 只看距离</text>
+        <text x="464" y="189">使用模型</text>
+        <text x="697" y="189">预测值</text>
+        <text x="222" y="281">揭晓真实值</text>
+        <text x="464" y="281">对比预测值</text>
+        <text x="697" y="281">绝对误差</text>
+      </g>
+      <g font-size="20">
+        <text x="222" y="129">12、14、22 分钟</text>
+        <text x="464" y="129">分组求平均</text>
+        <text x="697" y="129" fill="#096456" font-weight="bold">3 公里 → 16 分钟</text>
+        <text x="222" y="220">3 公里</text>
+        <text x="464" y="220">按距离查表</text>
+        <text x="697" y="220" fill="#096456" font-weight="bold">16 分钟</text>
+        <text x="222" y="312" fill="#994113" font-weight="bold">17 分钟</text>
+        <text x="464" y="312">| 17 − 16 |</text>
+        <text x="697" y="312" font-weight="bold">1 分钟</text>
+      </g>
+    </g>
+  </g>
+</svg>
